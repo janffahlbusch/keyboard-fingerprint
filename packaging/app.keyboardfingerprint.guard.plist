@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Runs as root: holds the key of the recordings and restarts the app when it is gone. -->
+<plist version="1.0"><dict>
+  <key>Label</key><string>app.keyboardfingerprint.guard</string>
+  <key>BundleProgram</key><string>Contents/MacOS/KFGuard</string>
+  <key>MachServices</key><dict><key>app.keyboardfingerprint.guard</key><true/></dict>
+  <key>AssociatedBundleIdentifiers</key><array><string>app.keyboardfingerprint.mac</string></array>
+  <key>RunAtLoad</key><true/>
+  <key>KeepAlive</key><dict><key>SuccessfulExit</key><false/></dict>
+</dict></plist>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Starts the app at login. While another copy runs, this one waits and takes over when that one is gone. -->
+<plist version="1.0"><dict>
+  <key>Label</key><string>app.keyboardfingerprint.watcher</string>
+  <key>BundleProgram</key><string>Contents/MacOS/KeyboardFingerprint</string>
+  <key>ProgramArguments</key><array><string>KeyboardFingerprint</string><string>--standby</string></array>
+  <key>AssociatedBundleIdentifiers</key><array><string>app.keyboardfingerprint.mac</string></array>
+  <key>LimitLoadToSessionType</key><string>Aqua</string>
+  <key>ProcessType</key><string>Interactive</string>
+  <key>RunAtLoad</key><true/>
+  <key>KeepAlive</key><true/>
+</dict></plist>
