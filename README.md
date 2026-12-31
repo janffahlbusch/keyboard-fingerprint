@@ -58,6 +58,12 @@ Quit it from the menu bar (this asks for Touch ID), then move the app to the Tra
 
 Movement is recorded and shown, but does not count for the lock unless you turn that on.
 
+Want to know more? Three guides with flow charts, no prior knowledge needed:
+
+- [Setup and daily use](docs/setup.md): from the first start to the lock screen
+- [Security](docs/security.md): what it protects against, what it cannot stop, and where everything is saved
+- [How the models were trained](docs/training.md): the data, the models and how good they really are
+
 ## How good is it
 
 Tested on people the models had never seen (BB-MAS data, general models without Buffalo data). Error is where missed
