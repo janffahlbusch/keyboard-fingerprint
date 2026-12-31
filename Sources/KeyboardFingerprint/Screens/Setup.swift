@@ -33,10 +33,12 @@ struct SetupView: View {
         case .permissions:
             head(s.usesGuard || !s.guardNeedsApproval ? "Allow two things" : "Allow three things", "macOS asks you for each. The app cannot work without them.")
             Card {
-                Row("keyboard", "Input Monitoring", "To see which keys you press and when") { allowed(s.inputMonitoring) { e.askInputMonitoring() } }; Line()
-                Row("macwindow", "Accessibility", "To cover the screen and block keys while it is locked") { allowed(s.accessibility) { e.askAccessibility() } }
+                // Accessibility first: it includes Input Monitoring, and macOS refuses that one while Accessibility is off.
+                Row("macwindow", "Accessibility", "To cover the screen and block keys while it is locked") { allowed(s.accessibility) { e.askAccessibility() } }; Line()
+                Row("keyboard", "Input Monitoring", "To see which keys you press and when. Usually comes with Accessibility") { allowed(s.inputMonitoring) { e.askInputMonitoring() } }
                 if s.guardNeedsApproval { Line(); Row("lock.shield", "Background service", "To keep the app running and your data locked away") { allowed(false) { e.openLoginItems() } } }
             }
+            Text("Is Keyboard Fingerprint missing in a list? Click + under the list and choose it from your Applications folder.").font(.small).foregroundStyle(Color.sub).fixedSize(horizontal: false, vertical: true)
             HStack(alignment: .top, spacing: 12) {
                 Image(systemName: "exclamationmark.triangle").foregroundStyle(Tone.amber.ink)
                 VStack(alignment: .leading, spacing: 4) { Text("What is saved").font(.strong); Text("Which keys you press and when, and how you move the pointer. In order, keys can reveal what you wrote. That is why it is saved encrypted and never leaves this Mac.").font(.small).fixedSize(horizontal: false, vertical: true) }

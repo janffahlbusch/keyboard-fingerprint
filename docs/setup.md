@@ -8,7 +8,7 @@ The app goes through three stages: you set it up once, it learns how you type, t
 
 ```mermaid
 flowchart TD
-    A["Install the background parts"] --> B["Allow Input Monitoring<br/>and Accessibility"]
+    A["Install the background parts"] --> B["Allow Accessibility<br/>and Input Monitoring"]
     B --> C["Check that all saved<br/>fingerprints are yours"]
     C --> D["Add your auth app"]
     D --> E["Write the recovery<br/>code on paper"]
@@ -18,12 +18,16 @@ flowchart TD
 
 | Step | Why |
 |---|---|
-| Input Monitoring | To see which keys you press and when |
 | Accessibility | To block keys while the screen is locked |
+| Input Monitoring | To see which keys you press and when. Usually comes with Accessibility |
 | Fingerprint check | Every finger saved on this Mac can unlock it, so none may belong to someone else |
 | Auth app, on your phone only | The second way in if Touch ID does not work |
 | Code on paper | The last way in. It works once, then you make a new one |
 | Lock screen test | So you know what it looks like before it happens for real |
+
+**The app is missing in a settings list?** Turn on Accessibility first. While it is off, macOS can refuse Input Monitoring
+without showing or listing anything. If the app is still missing, click **+** under the list and choose it from your
+Applications folder.
 
 ## 2. Learning
 

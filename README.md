@@ -37,7 +37,7 @@ cp -R "dist/Keyboard Fingerprint.app" /Applications/
 open "/Applications/Keyboard Fingerprint.app"
 ```
 
-The setup asks for Input Monitoring and Accessibility, and gives you two more ways to unlock: an auth app and a code on
+The setup asks for Accessibility and Input Monitoring, and gives you two more ways to unlock: an auth app and a code on
 paper. Keep both within reach before you see the lock screen for the first time.
 
 **Built without a developer signature**, the background service stays off. That service keeps the key of your

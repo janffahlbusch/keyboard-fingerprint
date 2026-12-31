@@ -497,7 +497,7 @@ final class Engine: ObservableObject {
     // MARK: setup
 
     func askInputMonitoring() { Permissions.requestInputMonitoring(); open("x-apple.systempreferences:com.apple.preference.security?Privacy_ListenEvent") }
-    func askAccessibility() { ShieldKeyFilter.requestAccessibility() }
+    func askAccessibility() { ShieldKeyFilter.requestAccessibility(); open("x-apple.systempreferences:com.apple.preference.security?Privacy_Accessibility") }
     func open(_ url: String) { URL(string: url).map { _ = NSWorkspace.shared.open($0) } }
 
     func confirmSetupFingers() {
